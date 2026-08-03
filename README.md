@@ -41,7 +41,7 @@ Durante o desenvolvimento deste projeto pratiquei conceitos como:
 ## 📂 Estrutura do projeto
 
 ```text
-📦 Weather-App
+📦 Web-clima
  ├── img/
  ├── index.html
  ├── style.css
