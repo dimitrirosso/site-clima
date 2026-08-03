@@ -14,7 +14,6 @@ let vento = document.getElementById('vento')
 
 
 
-
 async function mostrarTemp() {
    const resposta = await fetch(`https://api.openweathermap.org/data/2.5/weather?q=${texto.value}&appid=${apiKey}&units=metric&lang=pt_br`)
    const data = await resposta.json()
