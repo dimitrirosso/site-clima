@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="./image/app-de-clima.png" type="image/x-icon">
+    <title>Web Clima</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <section class="container">
+
+        <div class="weather">
+            <div class="search">
+                <input type="text" id="textoClima" placeholder="Buscar cidade">
+                <button id="botaoClima" class="botao">Pesquisar</button>
+            </div>
+
+            <h1 class="city" id="city"></h1>
+
+            <div class="infos">
+                <div class="tentativa">
+                    <div class="temp">
+                        <img class="imagem" src="" alt="">
+                    </div>
+                    
+                    <div class="temp-info">
+                        <p id="temp-value" class="temp-value">
+                            <sup></sup>
+                        </p>
+                
+                        <p class="temp-desc" id="temp-desc">Ensolarado</p>
+                    </div>
+                </div>
+
+
+                <div class="other-infos">
+                    <div class="info">
+                        
+                        <div class="temp_max" id="temp_max">
+                            <h2>Temp. max</h2>
+
+                            <p id="temp-max"><sup></sup></p>
+                        </div>
+
+                         <div class="temp_min" id="temp_min">
+                            <h2>Temp. min</h2>
+
+                            <p id="temp-min"><sup></sup></p>
+                        </div>
+
+                         <div class="humidity" id="humidity">
+                            <h2>Umidade</h2>
+
+                            <p id="umidade"></p>
+                        </div>
+
+                         <div class="wind" id="wind">
+                            <h2>Vento</h2>
+
+                            <p id="vento"></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
