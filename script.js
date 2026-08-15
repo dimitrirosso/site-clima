@@ -1,6 +1,7 @@
 
 let apiKey = '2dd3a0e0f9cfc837a3b7f0a2eb0395b0'
 
+
 let cityName = document.getElementById('city')
 let imagem = document.querySelector('.imagem')
 let botao = document.getElementById('botaoClima')
